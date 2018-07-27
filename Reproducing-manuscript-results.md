@@ -1,4 +1,4 @@
-The manuscript titled _no title yet sry_ shows the results obtained with this tool on two datasets: the _Pyrococcus furiosus_ standard, and a real-world dataset. In this section you'll find instructions to reproduce those results.
+The manuscript titled _no title yet sry_ shows the results obtained with this tool on two datasets: the _Pyrococcus furiosus_ standard, and a real-world dataset. In this section you'll find instructions to reproduce those results. To visualize them (or any other files processed with this pipeline), feel free to take advantage of the [Jupyter Notebook](https://github.com/anasilviacs/rescore/blob/pub/manuscript/reproducing-results.ipynb) included in this repository.
 
 ## _Pyrococcus furiosus_
 
