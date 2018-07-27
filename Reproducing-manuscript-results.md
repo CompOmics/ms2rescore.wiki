@@ -1,8 +1,6 @@
-## Reproducing manuscript results
-
 The manuscript titled _no title yet sry_ shows the results obtained with this tool on two datasets: the _Pyrococcus furiosus_ standard, and a real-world dataset. In this section you'll find instructions to reproduce those results.
 
-### _Pyrococcus furiosus_
+## _Pyrococcus furiosus_
 
 The spectrum file for this dataset can be downloaded from PRIDE, under identifier [PXD001077](https://www.ebi.ac.uk/pride/archive/projects/PXD001077). Download the file `Velos005137.mgf`.
 
@@ -29,7 +27,7 @@ percolator Velos005137.pin --trainFDR 0.01 -m Velos005137.pout -M Velos005137.po
 ```
 The resulting files contain target and decoy PSMs, as well as the weights the model attributed to each feature in the feature matrix.
 
-### _Homo sapiens_ brain and kidney spectra
+## _Homo sapiens_ brain and kidney spectra
 
 The spectra corresponding to this experiment can be found in PRIDE, under identifier [PXD001077](https://www.ebi.ac.uk/pride/archive/projects/PXD001077). Here the spectra are split into several mgf files; the results shown in the manuscript were obtained by processing them all together. This task is significantly more computationally intensive so it does take some time. If this isn't and issue, we make the concatenated spectrum file available from our servers:om our server: [genesis.ugent.be/uvpublicdata/silvia/PXD001468/all.mgf](http://genesis.ugent.be/uvpublicdata/silvia/PXD001468/all.mgf). In case this task proves too computationally demanding, please process each (or only one) spectrum file individually. 
 
