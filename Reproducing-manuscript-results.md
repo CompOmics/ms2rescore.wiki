@@ -19,7 +19,7 @@ Following this the configuration file should be adapted to the current goal. If 
 With these two files (mgf and PEPREC), the pipeline can be executed by issuing the following command:
 
 ```
-python ../driver.py Velos005137.mgf Velos005137.PEPREC config.json
+python ../../driver.py Velos005137.mgf Velos005137.PEPREC config.json
 ```
 This results in a file named `Velos005137.pin`, which is the input for Percolator. This file contains peptide and spectrum information and identifiers, along with the spectral similarity features calculated. To use Percolator, issue the following command:
 ```
@@ -35,7 +35,7 @@ The file `all.PEPREC` (which can be downloaded from [genesis.ugent.be/uvpublicda
 
 Issue the following command:
 ```
-python ../driver.py all.mgf all.PEPREC config.json
+python ../../driver.py all.mgf all.PEPREC config.json
 ```
 The result should be a file named `all.pin`. To run Percolator in an efficient way, you can tune its parameters. We ran it as follows:
 ```
