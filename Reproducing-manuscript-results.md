@@ -27,9 +27,9 @@ percolator Velos005137.pin --trainFDR 0.01 -m Velos005137.pout -M Velos005137.po
 ```
 The resulting files contain target and decoy PSMs, as well as the weights the model attributed to each feature in the feature matrix.
 
-## _Homo sapiens_ brain and kidney spectra
+## HEK sample
 
-The spectra corresponding to this experiment can be found in PRIDE, under identifier [PXD001077](https://www.ebi.ac.uk/pride/archive/projects/PXD001077). Here the spectra are split into several mgf files; the results shown in the manuscript were obtained by processing them all together. This task is significantly more computationally intensive so it does take some time. If this isn't and issue, we make the concatenated spectrum file available from our servers: [genesis.ugent.be/uvpublicdata/silvia/PXD001468/all.mgf](http://genesis.ugent.be/uvpublicdata/silvia/PXD001468/all.mgf). In case this task proves too computationally demanding, please process each (or only one) spectrum file individually. 
+The spectra corresponding to this experiment can be found in PRIDE, under identifier [PXD001468](https://www.ebi.ac.uk/pride/archive/projects/PXD001468). Here the spectra are split into several mgf files; the results shown in the manuscript were obtained by processing them all together. This task is significantly more computationally intensive so it does take some time. If this isn't and issue, we make the concatenated spectrum file available from our servers: [genesis.ugent.be/uvpublicdata/silvia/PXD001468/all.mgf](http://genesis.ugent.be/uvpublicdata/silvia/PXD001468/all.mgf). In case this task proves too computationally demanding, please process each (or only one) spectrum file individually. 
 
 The file `all.PEPREC` (which can be downloaded from [genesis.ugent.be/uvpublicdata/silvia/PXD001468/all.PEPREC](http://genesis.ugent.be/uvpublicdata/silvia/PXD001468/all.PEPREC)), was compiled from a search done with [MS-GF+](https://omics.pnl.gov/software/ms-gf), allowing for carbamidomethylation and oxidation (maximum 2). The configuration file in this folder should not need to be adjusted, with the exception of the `num_cpu` parameter which should reflect the number of CPU's you can dedicate to this task. Keep in mind that for the file including all the spectra there are > 1000000 PSMs and spectrum predictions and similarity metric computations will take a long time.
 
