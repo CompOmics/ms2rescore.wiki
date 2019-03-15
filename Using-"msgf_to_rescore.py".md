@@ -36,7 +36,7 @@ In this case, please open a text editor and in the file `msgf_to_rescore.py` com
 ```
 
 However, to execute the script, you will have to "trick" the code! Pass the following arguments as input:
-* `<mgf>`: the name of your `.mzid` identifications file, but with the `.mgf` suffix
+* `<mgf>`: the name of your `.mzid` identifications file, but with `.mgf` as its suffix
 * `<fasta>`: anything really, this file is only used when a search is ran :)
 
 Keep in mind that you will still need an `.mgf` file to execute the ReScore pipeline!
